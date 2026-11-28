@@ -3,3 +3,7 @@
 /spin/daycare  https://celik-jaya-management.netlify.app/management/spin-and-win/daycare  200
 /spin/tuition  https://celik-jaya-management.netlify.app/management/spin-and-win/tuition  200
 /enquiry       https://celik-jaya-management.netlify.app/management/enquiry  200
+
+# Celik Jaya Digital Learning (separate app, own Supabase + Netlify site; proxied, address bar stays on this domain)
+/digitallearning    https://celik-jaya-digital-learning.netlify.app/digitallearning        200!
+/digitallearning/*  https://celik-jaya-digital-learning.netlify.app/digitallearning/:splat  200!
